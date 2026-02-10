@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>pineapple template</title>
+	<style>
+		.body,h1, h2, h3, h4, h5, p, ul, li, nav, footer, header, section, div, article {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+          font-family: arial, sans-serif;
+		}
+		
+		}
+		.body {
+			display: flex;
+			background-color: #f0f0f0;
+			color: #333;
+			line-height: 1.4;
+		}
+		.header {
+			display: flex;
+			background: #dcb843;
+			padding: 10px 20px;
+			box-shadow: 0 5px 5px -5px rgba(0, 0, 0, 0.3);
+		}
+		.nav {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+		}
+		.nav ul {
+			list-style: none;
+			display: flex;
+			gap: 20px;
+		}
+		.nav ul li {
+			display: flex;
+			padding: 6px 12px;
+			cursor: pionter;
+			position: relative;
+		}
+		.nav u li a {
+			display: flex;
+			color: #634e00;
+			text-decoration: none;
+			font-weight: normal;
+			font-size: 0.9em;
+		}
+		.nav ul li.active,
+		.nav ul li:hover {
+			background: #f2e355;
+			box-shadow: 0 4px 0 #cca232 inset;
+			border-radius: 2px;
+		}
+		.search {
+			background: #bfaa00;
+			padding: 5px 10px;
+			display: flex;
+			align-items: center;
+			border-radius: 2px;
+			box-shadow: 2px 3px 6px #9b8f00 inset;
+		}
+		.search input {
+			border: none;
+			padding: 5px;
+			width: 160px;
+			outline: none;
+			font-size: 0.8em;
+		}
+		.search button {
+			border: none;
+			background: transparent;
+			font-size: 1em;
+			cursor: pointer;
+			color: #333;
+			margin-left: 5px;
+		}
+		.main {
+			max-width: 960px;
+			margin: 20px auto;
+			background: #fff;
+			padding: 20px 40px;
+			box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+		}
+		.intro h2 {
+			font-weight: normal;
+			font-size: 1.8em;
+			margin-bottom: 10px;
+		}
+		.intro p {
+			font-size: 0.9em;
+			margin-bottom: 20px;
+			color: #333;
+		}
+		.intro p a {
+			color: #d9a02f;
+			text-decoration: none;
+		}
+		.red-btn {
+			background: #b32a2a;
+			color: white;
+			border: none;
+			padding: 8px 18px;
+			cursor: pointer;
+			box-shadow: 3px 0 1px #ddd inset;
+			font-weight: bold;
+			border-radius: 2px;
+		}
+		.red-btn:hover {
+            background: #801919;
+		}
+		.hr {
+			margin: 10px 0 30px 0;
+			border: none;
+			border-bottom: 1px solid #ccc;
+		}
+		.project h3 {
+			font-weight: normal;
+			font-size: 1.4em;
+			color: #999c00;
+			margin-bottom: 20px;
+		}
+		.project-list {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 20px;
+		}
+		.project-list article {
+			background: #fafafa;
+			box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+			padding: 10px;
+			width: calc(33% - 13px);
+			box-sizing: border-box;
+		}
+		.project-list img {
+			width: 100%;
+			height: 80px;
+			object-fit: cover;
+			border: 6px solid #fafafa;
+			box-shadow: 0 0 10px #c8c8c8 insert;
+			margin-bottom: 8px;
+		}
+		.project-list p {
+			font-size: 0.74;
+			margin-bottom: 6px;
+			color: #000;
+		}
+		.project-list p em {
+			font-style: italic;
+			color: #c3a832;
+		}
+		.view-more {
+			display: block;
+			margin-bottom: 20px 0;
+		}
+		footer {
+			background: linear-gradient(to bottom);
+			color: #594f00;
+			padding: 30px 40px 15px 40px;
+
+		}
+		.footer-columns {
+			display: flex;
+			justify-content: space-between;
+			margin-bottom: 15px;
+		}
+		.footer-columns div
+		{
+			width: 22%;
+		}
+		.footer h4 {
+			font-weight: normal;
+			font-size: 1.1em;
+			margin-bottom: 10px;
+		}
+		.footer ul {
+			list-style: none;
+			font-size: 0.9em;
+		}
+		.footer ul li {
+			margin-bottom: 5px;
+		}
+		.footer p {
+			font-size: 0.9em;
+			line-height: 1.2;
+		}
+		.footer h5 {
+			margin-top: 20px;
+			font-weight: bold;
+			font-size: 1em;
+			color: #433400;
+		}
+		.footer-bottom {
+			display: flex;
+			justify-content: space-between;
+			font-size: 0.8em;
+			border-top: 1px solid 3996e00;
+			paddind-top: 10px;
+		}
+		.footer-bottom p {
+			margin: 0;
+		}
+		.footer-bottom nav a {
+			color: #634e00;
+			text-decoration: none;
+			margin: 0 3px;
+		}
+		.footer-bottom nav a:hover {
+			text-decoration: underline;
+		}
+	</style>
+</head>
+<body>
+	<div class="header">
+		<h1>PINEAPPLE</h1>
+	</div>
+
+	<nav>
+		<ul>
+			<li class="active"><a href="#">HOME</a></li>
+			<li><a href="#">GALLERY</a></li>
+			<li><a href="#">TEMPLATE</a></li>
+			<li><a href="#">THEME</a></li>
+			<li><a href="#">CONTACT</a></li>
+		</ul>
+		<div class="search">
+			<input type="text" placeholder="enter keyword here.."/>
+			<button>read more</button>
+		</div>
+	</nav>
+
+	<main>
+		<section class="intro">
+			<h2>FREE CSS TEMPLATES</h2>
+			<p>
+				Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+				tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+				quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+				consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+				cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+				proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+			</p>
+			<button class="red-button">read more</button>
+		</section>
+
+	<hr />
+
+	<section class="projects">
+		<h3>Mega Development projects</h3>
+		<div class="project-list">
+			<article>
+				<img src="https://static.asianpaints.com/content/dam/asianpaintsbeautifulhomes/bh-new-home-page-revamp/transform-you-spaces/compress-images/home-interior_result.png" alt="project 1"/>
+				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+				tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+				quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+				consequat. Duis aute irure dolor in </p>
+			</article>
+			<article>
+				<img src="https://media.istockphoto.com/id/1141708425/photo/red-apples.jpg?s=612x612&w=0&k=20&c=tAlaTEx0l-dhxB4ETtIozc8B8bOhP0kDbGzVOKqGmEw=" alt="project2"/>
+				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+				tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+				quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+				consequat. </p>
+			</article>
+			<article>
+				<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWVvBm4niO8kXwpA6bfEVSNfyjvSmlVHpf6A&s" alt="project3"/>
+				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+				tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+				quis nostrud exercitation ull.</p>
+			</article>
+			<article>
+				<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUAZPYOSJOXe_eAZ502TrcSBAt3KZs0Uay8g&s" alt="project 4"/>
+				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+				tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+				quis nostrud.</p>
+			</article>
+			<article>
+				<img src="https://cdn.britannica.com/16/60016-050-5D8447C8/peaks-Bora-Bora-Society-Islands-lagoon-French-Polynesia.jpg" alt="project 5"/>
+				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+				tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+				quis nostrud .</p>
+			</article>
+			<article>
+				<img src="https://static.vecteezy.com/system/resources/thumbnails/028/142/339/small/a-majestic-monarch-butterfly-in-mid-flight-symbolizing-the-awe-inspiring-journey-of-migration-against-a-pure-white-backdrop-photo.jpg" alt="project 6"/>
+				<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+				tempor incididunt.</p>
+			</article>
+		</div>
+		<button class="red-btn view more">VIEW MORE</button>
+	</section>
+</main>
+
+<footer>
+	<div class="footer-columns">
+		<div>
+			<h4>EVENTS</h4>
+			<ul>
+				<li>maennas ridiculous mus</li>
+				<li>quis velit sed lemila</li>
+				<li>ovilads id ultraisces ac met temo</li>
+				<li>dones mulla aliquies feltesu</li>
+				<li>mearic adipicing elemsntz</li>
+			</ul>
+		</div>
+		<div>
+			<h4>partners</h4>
+			<ul>
+				<li>dur volutops velit esr lesa</li>
+				<li>gste hustle aligues ligula</li>
+				<li>esae nsrtnse elemrsts </li>
+				<li>ovilides id ulterised ridiculus</li>
+			</ul>
+		</div>
+		<div>
+			<h4>profile</h4>
+			<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmodtempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim v.</p>
+			<h5>Join us</h5>
+			<p>nullam utricies tempor nisl,ac egetas diam aliquam</p>
+		</div>
+		<div>
+			<h4>HTML + CSS</h4>
+			<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmodtempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+			quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodoconsequat. Duis aute irure dolor in reprehendproident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+		</div>
+	</div>
+
+	<div class="footer-button">
+		<p>copyright your company name</p>
+		<p>webside templates by free CSS templates</p>
+		<nav>
+			<a href="#">home</a>
+			<a href="#">protfolio</a>
+			<a href="#">privacy policy</a>
+			<a href="#">about us</a>
+			<a href="#">contact</a>
+		</nav>
+	</div>
+</footer>
+
+
+</body>
+</html>
